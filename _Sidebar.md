@@ -1,5 +1,5 @@
 - [Home](https://github.com/SuSang-YuHee/New-Debate-Ducks/wiki/)  
 - Team 
-  - 😀 [Members](https://github.com/SuSang-YuHee/New-Debate-Ducks/wiki/Team-members)  
+  - 😀 [Members](https://github.com/SuSang-YuHee/New-Debate-Ducks/wiki/Team-Members)  
   - 📌 [Rules](https://github.com/SuSang-YuHee/New-Debate-Ducks/wiki/Team-Rules)   
 - Project
