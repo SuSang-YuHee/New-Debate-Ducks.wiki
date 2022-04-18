@@ -92,27 +92,3 @@
 | development | dev | 개발 중인 버전 |
 | feature | feat/branch-name | 개발 중인 기능 | 
 | hotfix | hotfix/branch-name | 긴급 수정 사항 |
-
-# PR Convention
-
-### PR 제목
-```
-[Client | Server | Deploy] title
-```
-### PR 본문
-```
-#### 반영 브랜치
-ex) feat/login -> dev
-
-#### 변경 사항
-ex) 로그인 시, 구글 소셜 로그인 기능을 추가했습니다.
-
-#### 테스트 결과
-ex) 현재 브랜치에서 구글 소셜 로그인 기능이 정상적으로 동작했습니다.(결과물에 대한 스크린샷 및 GIF를 첨부)
-```
-
-### PR 작성 시
-- assignees 및 label 지정
-- 관련 된 이슈가 있을 경우 Linked issue 지정
-- 테스트 결과는 생략 가능
-
