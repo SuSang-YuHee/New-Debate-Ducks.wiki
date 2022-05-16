@@ -19,7 +19,7 @@
 | 상수 | UPPER_DELIMITER_CASE |
 | 패키지, 모듈 | lowercase |
 | 클래스(CSS) | kebab-case, B__E(요소)—M(속성) |
-| 테이블 | PascalCase |
+| 테이블(DB) | PascalCase |
 | 컬럼(DB) | snake_case |
 
 ### Prefix
